@@ -38,8 +38,8 @@ def audio_to_json(file_path: str):
                     "role": "system",
                     "content": (
                         "Convert the following interview transcript into JSON.\n"
-                        "Identify recruiter and candidate.\n"
-                        "Return only JSON format:\n"
+                        "Identify who is the recruiter and who is the candidate.\n"
+                        "Return in JSON format only:\n"
                         "{ \"conversation\": [ {\"speaker\": \"recruiter\", \"text\": \"...\"} ] }"
                     )
                 },
